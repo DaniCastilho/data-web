@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pesquisa de Opinião - DataWeb</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pesquisa de Opinião</h1>
+  <p>Participe da nossa pesquisa e ajude a melhorar nossos serviços!</p>
+
+  <form action="sucesso.html" method="post">
+    
+    <!-- =========================
+         SEÇÃO 1: Dados pessoais
+    ========================== -->
+    <fieldset>
+      <legend>Dados Pessoais</legend>
+
+      <label for="nome">Nome completo:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="idade">Idade:</label>
+      <input type="number" id="idade" name="idade" min="12" max="100" required>
+
+      <label for="nascimento">Data de nascimento:</label>
+      <input type="date" id="nascimento" name="nascimento">
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="telefone">Telefone:</label>
+      <input type="tel" id="telefone" name="telefone" 
+             pattern="[0-9]{11}" placeholder="(99) 999999999">
+
+      <label for="foto">Foto de perfil (opcional):</label>
+      <input type="file" id="foto" name="foto" accept="image/*">
+    </fieldset>
+
+    
+
+    <!-- =========================
+         SEÇÃO 2: Perfil
+    ========================== -->
+    <fieldset>
+      <legend>Perfil</legend>
+
+      <p>Gênero:</p>
+      <input type="radio" id="masc" name="genero" value="masculino">
+      <label for="masc">Masculino</label><br>
+
+      <input type="radio" id="fem" name="genero" value="feminino">
+      <label for="fem">Feminino</label><br>
+
+      <input type="radio" id="outro" name="genero" value="outro">
+      <label for="outro">Outro</label><br>
+
+      <input type="radio" id="prefiro" name="genero" value="prefiro-nao-dizer">
+      <label for="prefiro">Prefiro não responder</label>
+
+      <hr>
+
+      <label for="estado-civil">Estado civil:</label>
+      <select id="estado-civil" name="estado-civil">
+        <option value="">Selecione</option>
+        <option value="solteiro">Solteiro(a)</option>
+        <option value="casado">Casado(a)</option>
+        <option value="divorciado">Divorciado(a)</option>
+        <option value="viuvo">Viúvo(a)</option>
+      </select>
+
+      <label for="estado">Estado:</label>
+      <select id="estado" name="estado" required>
+        <option value="">Selecione</option>
+        <option value="RJ">Rio de Janeiro</option>
+        <option value="SP">São Paulo</option>
+        <option value="MG">Minas Gerais</option>
+        <option value="RS">Rio Grande do Sul</option>
+      </select>
+
+      <label for="cidade">Cidade:</label>
+      <input type="text" id="cidade" name="cidade">
+    </fieldset>
+
+    
+
+    <!-- =========================
+         SEÇÃO 3: Hábitos e preferências
+    ========================== -->
+    <fieldset>
+      <legend>Hábitos e Preferências</legend>
+
+      <label for="tempo-online">Quanto tempo você passa online por dia (em horas)?</label>
+      <input type="range" id="tempo-online" name="tempo-online" min="0" max="24">
+      <hr>
+
+      <p>Quais redes sociais você usa?</p>
+      <input type="checkbox" id="insta" name="redes" value="instagram">
+      <label for="insta">Instagram</label><br>
+
+      <input type="checkbox" id="tiktok" name="redes" value="tiktok">
+      <label for="tiktok">TikTok</label><br>
+
+      <input type="checkbox" id="yt" name="redes" value="youtube">
+      <label for="yt">YouTube</label><br>
+
+      <input type="checkbox" id="fb" name="redes" value="facebook">
+      <label for="fb">Facebook</label><br>
+
+      <hr>
+      <label for="musica">Estilo musical favorito:</label>
+      <input list="generos" id="musica" name="musica">
+      <datalist id="generos">
+        <option value="Rock">
+        <option value="Pop">
+        <option value="Sertanejo">
+        <option value="Eletrônico">
+        <option value="Funk">
+      </datalist>
+      <hr>
+      <label for="cor">Cor favorita:</label>
+      <input type="color" id="cor" name="cor">
+    </fieldset>
+
+    
+
+    <!-- =========================
+         SEÇÃO 4: Opiniões
+    ========================== -->
+    <fieldset>
+      <legend>Opiniões</legend>
+
+      <p>O que você acha da qualidade do nosso serviço?</p>
+      <input type="radio" id="otimo" name="opiniao" value="otima">
+      <label for="otimo">Ótima</label><br>
+
+      <input type="radio" id="boa" name="opiniao" value="boa">
+      <label for="boa">Boa</label><br>
+
+      <input type="radio" id="regular" name="opiniao" value="regular">
+      <label for="regular">Regular</label><br>
+
+      <input type="radio" id="ruim" name="opiniao" value="ruim">
+      <label for="ruim">Ruim</label><br>
+
+      <label for="comentario">Escreva sua opinião:</label>
+      <textarea id="comentario" name="comentario" placeholder="Digite aqui..."></textarea>
+    </fieldset>
+
+    
+
+    <!-- =========================
+         SEÇÃO 5: Confirmações
+    ========================== -->
+    <fieldset>
+      <legend>Confirmações</legend>
+      <label>
+        <input type="checkbox" required> Aceito participar da pesquisa
+      </label><br>
+
+      <label>
+        <input type="checkbox"> Quero receber os resultados por e-mail
+      </label>
+    </fieldset>
+
+    
+
+    <!-- =========================
+         BOTÕES
+    ========================== -->
+    <button type="submit">Enviar respostas</button>
+    <button type="reset">Limpar formulário</button>
+  </form>
+</body>
+</html>
