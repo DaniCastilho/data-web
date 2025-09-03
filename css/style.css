@@ -7,16 +7,19 @@ body, h1, p, form, fieldset, legend, label, input, select, textarea, button {
 
 /* ===== Estilo geral da página ===== */
 body {
-  font-family: Arial, sans-serif;
+   font-family: "Work Sans", sans-serif;
   background-color: #f9f9f9;
   padding: 20px;
   max-width: 700px;
   margin: 0 auto;
 }
+header{
+  text-align: center;
+}
 
 h1 {
-  text-align: center;
   margin-bottom: 10px;
+  font-family: "Fjalla One", sans-serif;;
 }
 
 p {
